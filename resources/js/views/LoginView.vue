@@ -2,7 +2,6 @@
 import { onMounted, onUnmounted, ref, shallowRef, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import gsap from 'gsap';
-import { ShieldCheckIcon } from '@lucide/vue';
 import { toast } from 'vue-sonner';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -137,8 +136,8 @@ function selectDemo(demoEmail: string): void {
     <div ref="loginCardRef" class="login-card w-full max-w-md">
       <Card class="w-full">
         <CardHeader class="text-center">
-          <div class="login-emblem mx-auto mb-2 flex size-12 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md">
-            <ShieldCheckIcon class="size-6" />
+          <div class="login-emblem neu-surface-sm mx-auto mb-2 flex size-14 items-center justify-center rounded-2xl p-2">
+            <img src="/images/logo-padang.png" alt="Logo Kota Padang" class="size-full object-contain" />
           </div>
           <CardTitle class="login-stagger text-xl">Dashboard Eksekutif</CardTitle>
           <CardDescription class="login-stagger">

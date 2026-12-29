@@ -19,7 +19,6 @@ import {
   MessageSquareWarningIcon,
   MonitorIcon,
   MoonIcon,
-  ShieldCheckIcon,
   SunIcon,
   TargetIcon,
   UserCogIcon,
@@ -243,8 +242,8 @@ onUnmounted(() => {
           <SidebarMenuItem>
             <SidebarMenuButton size="lg" as-child>
               <RouterLink to="/">
-                <div class="flex size-8 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md">
-                  <ShieldCheckIcon class="size-4" />
+                <div class="neu-surface-sm flex size-8 shrink-0 items-center justify-center rounded-xl p-1">
+                  <img src="/images/logo-padang.png" alt="Logo Kota Padang" class="size-full object-contain" />
                 </div>
                 <div class="grid flex-1 text-left text-sm leading-tight">
                   <span class="truncate font-semibold">Dashboard Eksekutif</span>

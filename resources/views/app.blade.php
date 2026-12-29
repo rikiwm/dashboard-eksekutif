@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="app-env" content="{{ config('app.env') }}">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#0d9488">
+    <link rel="icon" type="image/png" href="/images/logo-padang.png">
     <link rel="manifest" href="/manifest.webmanifest">
     <title>Dashboard Eksekutif — Sistem Verifikasi & Monitoring Kota Padang</title>
     <script>
