@@ -1,0 +1,17 @@
+{
+  "name": "E-Wali Kota Padang — Verifikasi & Monitoring Eksekutif",
+  "short_name": "E-Wali Kota",
+  "description": "Sistem Verifikasi, Pengawasan Program Unggulan, dan Monitoring Kinerja OPD Pemerintah Kota Padang.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
